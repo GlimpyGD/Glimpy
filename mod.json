@@ -1,0 +1,8 @@
+{
+  "glimpy-version": "v1.0.0",
+  "id": "com.glimpy.loader",
+  "name": "Glimpy Mod Loader",
+  "developer": "Glimpy Team",
+  "description": "The next-generation, cross-platform mod loader for Geometry Dash.",
+  "platforms": ["windows", "macos", "android", "ios"]
+}
