@@ -1,0 +1,32 @@
+# Based on Google C++ Style, customized for Glimpy
+Language: Cpp
+BasedOnStyle: Google
+
+# Indentation and Spacing
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+ColumnLimit: 100
+
+# Braces and Control Statements
+BreakBeforeBraces: Attach
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortIfStatementsOnASingleLine: false
+AllowShortLoopsOnASingleLine: false
+
+# Pointers and References
+DerivePointerAlignment: false
+PointerAlignment: Left
+
+# Sorting and Namespaces
+SortIncludes: true
+IncludeStyle:
+  Regex: '^(<|"(glimpy|loader|platform)/)'
+  Priority: 1
+IncludeBlocks: Preserve
+
+# Spaces
+SpaceBeforeCPPColon: true
+SpaceBeforeParens: ControlStatements
+SpaceInEmptyParentheses: false
+SpacesBeforeTrailingComments: 2
