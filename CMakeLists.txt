@@ -13,7 +13,7 @@ add_library(glimpy SHARED
     src/loader/hooks.cpp
 )
 
-# Platform-specific source compilation
+# Platform specific source
 if(ANDROID)
     message(STATUS "Configuring Glimpy for Android / JNI...")
     target_sources(glimpy PRIVATE src/platform/android_jni.cpp)
