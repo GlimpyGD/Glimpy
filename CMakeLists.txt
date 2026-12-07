@@ -24,7 +24,7 @@ elseif(APPLE)
 endif()
 
 # ==========================================
-# All-in-One CPack Packaging Configuration
+# multiple codes in 1 ig
 # ==========================================
 set(CPACK_PACKAGE_NAME "Glimpy")
 set(CPACK_PACKAGE_VENDOR "Glimpy Team")
