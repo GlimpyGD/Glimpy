@@ -1,0 +1,96 @@
+# Build directories (CMake / Ninja / Make / MSBuild)
+build/
+build-*/
+cmake-build-*/
+dist/
+out/
+bin/
+obj/
+x64/
+x86/
+Win32/
+Release/
+Debug/
+RelWithDebInfo/
+MinSizeRel/
+
+# Compiled binaries & Geometry Dash mod libraries (Windows, macOS, Linux)
+*.dll
+*.dylib
+*.so
+*.so.*
+*.exe
+*.pdb
+*.lib
+*.exp
+*.a
+*.o
+*.obj
+*.ilk
+*.idb
+*.pch
+*.ipch
+*.dSYM/
+
+# Cross-platform installer & package outputs (Windows NSIS, macOS, Linux)
+*.nsis.log
+*Setup*.exe
+*Installer*.exe
+*.dmg
+*.pkg
+*.app/
+*.deb
+*.rpm
+*.AppImage
+*.tar.gz
+*.tar.xz
+*.zip
+
+# CMake & C++ dependency caches
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+install_manifest.txt
+compile_commands.json
+.cpm-cache/
+vcpkg_installed/
+
+# Visual Studio / MSVC (Windows)
+.vs/
+*.vcxproj*
+*.sln
+*.filters
+*.user
+*.suo
+*.ncb
+*.opensdf
+*.sdf
+*.tlog
+
+# Xcode (macOS)
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+
+# VS Code, CLion & other editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs & temporary files
+*.log
+*.tmp
+*.temp
+
+# OS clutterfunk (Windows, macOS, Linux)
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+desktop.ini
+*~
