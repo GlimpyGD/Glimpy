@@ -1,21 +1,21 @@
-; --- Glimpy Windows Installer Script ---
+; --- Glimpy Windows Stuff ---
 
 !define APPNAME "Glimpy Mod Loader"
 !define VERSION "1.0.0"
 !define COMPANY "Glimpy Team"
 !define MAIN_EXECUTABLE "glimpy.dll"
 
-; Set the name of the installer executable that will be generated
+; Set the name of the installer executable that will be made
 Name "${APPNAME}"
 OutFile "Glimpy-Installer-Windows.exe"
 
-; Default installation folder (will try to find Steam/Geometry Dash if possible)
+; Default installation folder (it will try to find Steam/Geometry Dash if possible)
 InstallDir "$PROGRAMFILES64\Steam\steamapps\common\Geometry Dash"
 
 ; Request application privileges for Windows Vista/7/8/10/11
 RequestExecutionLevel admin
 
-; --- Modern UI Settings ---
+; --- UI Settings ---
 !include "MUI2.nsh"
 
 !define MUI_ABORTWARNING
@@ -54,13 +54,12 @@ Section "InstallGlimpy" SEC01
     WriteRegStr HKLM "Software\Microsoft\Windows\CurrentVersion\Uninstall\Glimpy" "UninstallString" "$INSTDIR\uninstall_glimpy.exe"
 SectionEnd
 
-; --- Uninstallation Logic ---
+; --- Uninstall Logic ---
 Section "Uninstall"
     ; Remove Glimpy files from the game folder
     Delete "$INSTDIR\glimpy.dll"
     Delete "$INSTDIR\mod.json"
     Delete "$INSTDIR\uninstall_glimpy.exe"
 
-    ; Remove registry entries
     DeleteRegKey HKLM "Software\Microsoft\Windows\CurrentVersion\Uninstall\Glimpy"
 SectionEnd
